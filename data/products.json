@@ -1,0 +1,152 @@
+[
+  {
+    "id": "maq-001",
+    "name": "Labial Velvet Mate",
+    "category": "Maquillaje",
+    "price": 320,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Acabado suave y aterciopelado de larga duración.",
+    "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": true,
+    "variants": ["Rosa Viejo", "Nude Cálido", "Berry Suave"]
+  },
+  {
+    "id": "maq-002",
+    "name": "Brillo Labial Hidratante",
+    "category": "Maquillaje",
+    "price": 240,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris. Brillo sutil sin sensación pegajosa.",
+    "image": "https://images.unsplash.com/photo-1631214520018-294b05f29db4?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": false,
+    "variants": ["Clear Glow", "Pink Quartz", "Peach"]
+  },
+  {
+    "id": "maq-003",
+    "name": "Paleta de Sombras Rose",
+    "category": "Maquillaje",
+    "price": 590,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore. Tonos neutros y rosados fáciles de difuminar.",
+    "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "rop-001",
+    "name": "Vestido Floral Midi",
+    "category": "Ropa",
+    "price": 980,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt. Tela ligera y corte favorecedor.",
+    "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": true,
+    "variants": ["S", "M", "L"]
+  },
+  {
+    "id": "rop-002",
+    "name": "Suéter de Punto Clásico",
+    "category": "Ropa",
+    "price": 850,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mollit anim id est laborum. Ideal para combinar con jeans o faldas en días frescos.",
+    "image": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": false,
+    "variants": ["Crema (S)", "Crema (M)", "Crema (L)"]
+  },
+  {
+    "id": "rop-003",
+    "name": "Cárdigan Tejido Pastel",
+    "category": "Ropa",
+    "price": 760,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Actualmente agotado, ¡pronto vuelve en stock!",
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80",
+    "inStock": false,
+    "featured": false,
+    "variants": ["S", "M"]
+  },
+  {
+    "id": "car-001",
+    "name": "Cartera de Mano Estructurada",
+    "category": "Carteras",
+    "price": 1250,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Espaciosa, elegante y con herrajes dorados delicados.",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": true,
+    "variants": ["Rosa Empolvado", "Negro", "Beige"]
+  },
+  {
+    "id": "car-002",
+    "name": "Bandolera Minimalista",
+    "category": "Carteras",
+    "price": 940,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed cursus ante dapibus diam. Correa ajustable y compartimentos internos prácticos.",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": false,
+    "variants": ["Tabaco", "Negro", "Arena"]
+  },
+  {
+    "id": "car-003",
+    "name": "Bolsa Tote de Lona",
+    "category": "Carteras",
+    "price": 480,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla quis sem at nibh elementum imperdiet. Perfecta para el día a día, compras o universidad.",
+    "image": "https://images.unsplash.com/photo-1578237493287-8d4d2b03591a?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": false
+  },
+  {
+    "id": "acc-001",
+    "name": "Argollas Doradas Clásicas",
+    "category": "Accesorios",
+    "price": 290,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sagittis ipsum. Praesent mauris. Ligeras y cómodas para usar todo el día.",
+    "image": "https://images.unsplash.com/photo-1630019852942-f89202989a59?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": true,
+    "variants": ["Pequeñas", "Medianas"]
+  },
+  {
+    "id": "acc-002",
+    "name": "Aretes de Perla Colgantes",
+    "category": "Accesorios",
+    "price": 340,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce nec tellus sed augue semper porta. Un toque romántico y atemporal para ocasiones especiales.",
+    "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80",
+    "inStock": false,
+    "featured": false
+  },
+  {
+    "id": "otr-001",
+    "name": "Set de Vela Aromática",
+    "category": "Otros",
+    "price": 420,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris massa. Vestibulum lacinia arcu eget nulla. Aroma suave para crear un ambiente acogedor.",
+    "image": "https://images.unsplash.com/photo-1629786270823-3440bd45d1d5?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": false,
+    "variants": ["Vainilla Rosé", "Lavanda", "Peonía"]
+  },
+  {
+    "id": "otr-002",
+    "name": "Diario Boho Pasta Dura",
+    "category": "Otros",
+    "price": 360,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Class aptent taciti sociosqu ad litora torquent. Páginas gruesas ideales para journaling.",
+    "image": "https://images.unsplash.com/photo-1594103078671-cbece6eb3cb1?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": false,
+    "variants": ["Rosa Pastel", "Marfil"]
+  },
+  {
+    "id": "otr-003",
+    "name": "Kit Mental Reset",
+    "category": "Otros",
+    "price": 650,
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Per conubia nostra, per inceptos himenaeos. Incluye libreta, separadores y detalles de autocuidado.",
+    "image": "https://images.unsplash.com/photo-1518082049942-62a4e31b18d3?auto=format&fit=crop&w=800&q=80",
+    "inStock": true,
+    "featured": false
+  }
+]
