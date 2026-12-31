@@ -89,6 +89,13 @@ main {
   flex: 1;
 }
 
+/* Offset anchor scrolling so sections clear the sticky header */
+#inicio,
+#productos,
+#sobre-nosotros {
+  scroll-margin-top: 96px;
+}
+
 :focus-visible {
   outline: 2px solid var(--accent-dark);
   outline-offset: 2px;
@@ -1552,6 +1559,12 @@ main {
 
   .header-inner {
     height: 76px;
+  }
+
+  #inicio,
+  #productos,
+  #sobre-nosotros {
+    scroll-margin-top: 104px;
   }
 
   .brand-logo {

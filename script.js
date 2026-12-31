@@ -91,10 +91,13 @@
   };
 
   let toastTimer = null;
+  let carouselTimer = null;
+  let carouselPaused = false;
   let mobileMenuOpen = false;
   let cartOpen = false;
   let modalOpen = false;
   let touchStartX = 0;
+  const CAROUSEL_INTERVAL_MS = 4500;
 
   // Helpers
   function formatPrice(amount) {
@@ -241,6 +244,22 @@
       .join('');
 
     updateCarouselPosition();
+    startCarouselAutoplay();
+  }
+
+  function startCarouselAutoplay() {
+    stopCarouselAutoplay();
+    if (state.featured.length <= 1 || carouselPaused) return;
+    carouselTimer = window.setInterval(function () {
+      goToSlide(state.carouselIndex + 1, false);
+    }, CAROUSEL_INTERVAL_MS);
+  }
+
+  function stopCarouselAutoplay() {
+    if (carouselTimer !== null) {
+      window.clearInterval(carouselTimer);
+      carouselTimer = null;
+    }
   }
 
   function updateCarouselPosition() {
@@ -255,11 +274,14 @@
     });
   }
 
-  function goToSlide(index) {
+  function goToSlide(index, resetTimer) {
     const total = state.featured.length;
     if (!total) return;
     state.carouselIndex = (index + total) % total;
     updateCarouselPosition();
+    if (resetTimer) {
+      startCarouselAutoplay();
+    }
   }
 
   // Catalog Filtering & Grid
@@ -644,19 +666,40 @@
       renderCatalog();
     });
 
-    // Carousel controls & swipe support
+    // Scroll smoothly to the very top for all "Inicio" / brand links
+    document.querySelectorAll('a[href="#inicio"]').forEach(function (link) {
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        closeDesktopDropdown();
+        closeMobileMenu();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+
+    // Carousel controls, swipe support & hover pause
     el.carouselPrev.addEventListener('click', function () {
-      goToSlide(state.carouselIndex - 1);
+      goToSlide(state.carouselIndex - 1, true);
     });
 
     el.carouselNext.addEventListener('click', function () {
-      goToSlide(state.carouselIndex + 1);
+      goToSlide(state.carouselIndex + 1, true);
     });
 
     el.carouselDots.addEventListener('click', function (e) {
       const dot = e.target.closest('.carousel-dot');
       if (!dot) return;
-      goToSlide(Number(dot.getAttribute('data-slide-index')));
+      goToSlide(Number(dot.getAttribute('data-slide-index')), true);
+    });
+
+    const carouselBlock = el.carouselViewport.closest('.carousel-block') || el.carouselViewport;
+    carouselBlock.addEventListener('mouseenter', function () {
+      carouselPaused = true;
+      stopCarouselAutoplay();
+    });
+
+    carouselBlock.addEventListener('mouseleave', function () {
+      carouselPaused = false;
+      startCarouselAutoplay();
     });
 
     el.carouselViewport.addEventListener('touchstart', function (e) {
@@ -666,7 +709,7 @@
     el.carouselViewport.addEventListener('touchend', function (e) {
       const diff = touchStartX - e.changedTouches[0].clientX;
       if (Math.abs(diff) > 45) {
-        goToSlide(diff > 0 ? state.carouselIndex + 1 : state.carouselIndex - 1);
+        goToSlide(diff > 0 ? state.carouselIndex + 1 : state.carouselIndex - 1, true);
       }
     }, { passive: true });
 
